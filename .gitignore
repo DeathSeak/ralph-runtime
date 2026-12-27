@@ -1,0 +1,25 @@
+# Rust
+/ralph-engine/target/
+**/target/
+
+# Python / CUDA build artifacts
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+**/build/
+**/dist/
+*.pyd
+*.so
+*.dll
+*.exp
+*.lib
+*.obj
+.venv/
+venv/
+
+# Model weights & local caches
+*.ralph
+*.gguf
+*.safetensors
+.DS_Store
+Thumbs.db

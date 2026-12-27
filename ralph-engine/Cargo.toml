@@ -1,0 +1,32 @@
+[package]
+name = "ralph_engine"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+description = "Hardware-native 2.00-bit inference kernels and runtime for RalphForCausalLM"
+
+[lib]
+name = "ralph_engine"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "bench_m1"
+path = "src/bin/bench_m1.rs"
+
+[[bin]]
+name = "ralph"
+path = "src/main.rs"
+
+[dependencies]
+memmap2 = "0.9"
+rayon = "1.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+# Keep panic = "unwind" so cdylib C-ABI entrypoints can catch_unwind cleanly instead of aborting host processes.
