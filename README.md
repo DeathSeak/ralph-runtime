@@ -206,7 +206,4 @@ for chunk in stream:
 
 ## License
 
-Dual-licensed (see [`LICENSE`](LICENSE)):
-
-1. **Non-commercial use** &mdash; [`PolyForm Noncommercial License 1.0.0`](https://polyformproject.org/licenses/noncommercial/1.0.0/). Free for personal, local, educational, academic, and other non-commercial use.
-2. **Commercial use** &mdash; a paid yearly commercial license is required for any commercial use, hosted API/SaaS, or business deployment for monetary advantage. Reach out via the contact details on [Hugging Face (`@DeathSeak`)](https://huggingface.co/DeathSeak) or [GitHub (`@DeathSeak`)](https://github.com/DeathSeak).
+Licensed under the **GNU Affero General Public License v3.0 (`AGPL-3.0`)** (see [`LICENSE`](LICENSE)).

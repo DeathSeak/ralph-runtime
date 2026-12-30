@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "ralph-gpu"
 version = "0.1.0"
 description = "Native CUDA & Triton 2-bit GPU inference runtime for .ralph models"
+license = "AGPL-3.0-only"
 requires-python = ">=3.10"
 dependencies = [
     "numpy>=1.24",
